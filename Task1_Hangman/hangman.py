@@ -1,9 +1,9 @@
 import random
 
-# Words for the game
+
 words = ["python", "computer", "programming", "developer", "keyboard"]
 
-# Hangman stages
+
 hangman = [
     """
      -----
