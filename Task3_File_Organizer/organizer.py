@@ -2,10 +2,10 @@
 import os
 import shutil
 
-# Source folder
+
 source_folder = "Test_Files"
 
-# File categories
+
 file_types = {
     "Documents": [".pdf", ".docx", ".txt"],
     "Images": [".jpg", ".jpeg", ".png"],
@@ -14,7 +14,7 @@ file_types = {
     "Code": [".py", ".java", ".html", ".css", ".js"]
 }
 
-# Organize files
+
 for filename in os.listdir(source_folder):
 
     file_path = os.path.join(source_folder, filename)
