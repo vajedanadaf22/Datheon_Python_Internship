@@ -1,32 +1,28 @@
-# Stock Portfolio Performance Tracker
 
-## Description
-This is a Python-based Stock Portfolio Performance Tracker. It allows users to enter stock symbols, purchase prices, and share quantities. The program calculates the total investment and portfolio performance.
+# Automated File Organizer
 
-## Features
-- Enter stock ticker symbols.
-- Add stock purchase prices.
-- Enter the number of shares.
-- Calculate total investment.
-- Track portfolio performance.
-- Store portfolio data in CSV files.
-
-## Project Files
-- `portfolio.py` – Main Python program.
-- `portfolio_summary.csv` – Stores portfolio summary.
-- `stock_prices.csv` – Stores stock price details.
+## Project Description
+This Python project automatically organizes files into different folders based on their file extensions.
 
 ## Technologies Used
 - Python
-- CSV File Handling
+- OS Module
+- Shutil Module
+
+## Features
+- Automatically detects file extensions.
+- Creates folders for different file categories.
+- Moves files into their respective folders.
+- Supports documents, images, videos, archives, and code files.
 
 ## How to Run
-```bash
-python portfolio.py
-```
+1. Open the project folder in VS Code.
+2. Open the terminal.
+3. Run the following command:
 
-## Project Type
-Python Programming Internship – Task 2
+   python organizer.py
 
-## Author
-Vajeda Nadaf
+## Project Structure
+- organizer.py - Main Python program.
+- Test_Files - Folder containing sample files.
+- README.md - Project documentation.
