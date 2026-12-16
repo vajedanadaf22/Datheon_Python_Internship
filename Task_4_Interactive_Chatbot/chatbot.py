@@ -22,16 +22,16 @@ def normalize_input(user_input):
 def get_response(user_input, data):
     message = normalize_input(user_input)
 
-    # Exit commands
+    
     if re.search(r"\b(bye|exit|quit)\b", message):
         return "Goodbye! Have a great day!", True
 
-    # Greeting detection
+    
     for greeting in data["greetings"]:
         if re.search(r"\b" + re.escape(greeting) + r"\b", message):
             return "Hello! Welcome to customer support. How can I help you?", False
 
-    # Multiple FAQ matching
+    
     matched_answers = []
 
     for faq in data["faqs"]:
